@@ -1,1 +1,59 @@
 @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.favorite-stores-bg-container {
+    height: 100vh;
+    background-size: cover;
+    background-color: #894bca;
+}
+
+.favorite-stores-top-card {
+    height: 46vh;
+    padding: 6px;
+}
+
+.favorite-stores-top-card-heading {
+    font-family: "Bree Serif";
+    font-size: 32px;
+    color: #ffffff;
+    padding: 18px;
+    margin: 6px;
+}
+
+.favorite-stores-top-card-image {
+    height: 40vh;
+}
+
+.favorite-stores-bottom-card {
+    background-color: #ffffff;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    padding: 18px;
+}
+
+.favorite-stores-bottom-heading {
+    font-family: "Roboto";
+    font-size: 22px;
+    font-weight: bold;
+    color: #f780c3;
+    margin: 6px;
+}
+
+.amazon-image {
+    height: 14vh;
+    margin: 6px;
+}
+
+.amazon-text-card {
+    padding: 8px;
+}
+
+.amazon-heading {
+    font-size: 26px;
+    font-weight: bold;
+    color: #323f4b;
+}
+
+.amazon-para {
+    font-size: 14px;
+    color: #7b8794;
+}
